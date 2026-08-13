@@ -1,0 +1,9 @@
+{
+  "projectWorkItemEmployeeApp": {
+    "InspectorSkill": {
+      "null": "",
+      "PROCESS_AUTHORIZER": "PROCESS_AUTHORIZER",
+      "TERMINATION_AUTHORIZER": "TERMINATION_AUTHORIZER"
+    }
+  }
+}

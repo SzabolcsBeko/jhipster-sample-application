@@ -44,6 +44,11 @@ public class CacheConfiguration {
             createCache(cm, com.aerometal.myapp.domain.User.class.getName());
             createCache(cm, com.aerometal.myapp.domain.Authority.class.getName());
             createCache(cm, com.aerometal.myapp.domain.User.class.getName() + ".authorities");
+            createCache(cm, com.aerometal.myapp.domain.Employee.class.getName());
+            createCache(cm, com.aerometal.myapp.domain.Project.class.getName());
+            createCache(cm, com.aerometal.myapp.domain.Project.class.getName() + ".workitems");
+            createCache(cm, com.aerometal.myapp.domain.WorkItem.class.getName());
+            createCache(cm, com.aerometal.myapp.domain.WorkItem.class.getName() + ".employees");
             // jhipster-needle-ehcache-add-entry
         };
     }
