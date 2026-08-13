@@ -1,0 +1,28 @@
+{
+  "annotations": {
+    "changelogDate": "20260813204550"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "fields": [
+    {
+      "fieldName": "workItemName",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "workHour",
+      "fieldType": "Integer"
+    }
+  ],
+  "name": "WorkItem",
+  "relationships": [
+    {
+      "otherEntityName": "employee",
+      "relationshipName": "employee",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}
