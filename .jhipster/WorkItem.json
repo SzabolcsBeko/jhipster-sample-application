@@ -1,0 +1,26 @@
+{
+  "annotations": {
+    "changelogDate": "20260813185003"
+  },
+  "applications": ["*"],
+  "fields": [
+    {
+      "fieldName": "workItemName",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "workHour",
+      "fieldType": "Integer"
+    }
+  ],
+  "name": "WorkItem",
+  "relationships": [
+    {
+      "otherEntityName": "employee",
+      "relationshipName": "employee",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "searchEngine": "no"
+}
