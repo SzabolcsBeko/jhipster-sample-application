@@ -1,0 +1,34 @@
+{
+  "projectWorkItemEmployeeApp": {
+    "employee": {
+      "home": {
+        "title": "Employees",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Egy új Employee létrehozása",
+        "createOrEditLabel": "Hozzon létre, vagy módosítson Employeet",
+        "notFound": "No Employees found"
+      },
+      "created": "Egy új Employee lett létrehozva {{ param }} azonosítóval",
+      "updated": "A Employee módosítva lett {{ param }} azonosítóval",
+      "deleted": "A Employee törölve lett {{ param }} azonosítóval",
+      "delete": {
+        "question": "Biztos benne, hogy törölni szeretné az Employeet {{ id }} azonosítóval?"
+      },
+      "detail": {
+        "title": "Employee"
+      },
+      "id": "ID",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phoneNumber": "Phone Number",
+      "hireDate": "Hire Date",
+      "salary": "Salary",
+      "active": "Active",
+      "workHours": "Work Hours",
+      "techSkillSet": "Tech Skill Set",
+      "authSkillSet": "Auth Skill Set",
+      "workItem": "Work Item"
+    }
+  }
+}
