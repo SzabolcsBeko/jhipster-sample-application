@@ -1,0 +1,51 @@
+
+
+entity Employee {
+	firstName String
+	lastName String
+	email String
+	phoneNumber String
+	hireDate Instant
+	salary Long
+	active Boolean
+    workHours Integer
+    techSkillSet TechnicalSkill
+    authSkillSet InspectorSkill
+  
+}
+
+enum TechnicalSkill {
+	ENGINE_COMPONENT_REPAIRER, AUXILIARY_EQUIPMENT_REPAIRER, INTERIM
+}
+
+enum InspectorSkill {
+	PROCESS_AUTHORIZER, TERMINATION_AUTHORIZER
+}
+
+entity Project {
+	projectName String
+	projectStatus String
+	startDate LocalDate
+    dueDate LocalDate
+    totalWorkHours Integer
+}
+
+entity WorkItem {
+	workItemName String
+    workHour Integer
+}
+
+enum Language {
+    ENGLISH, HUNGARIAN
+}
+
+relationship OneToMany {
+	Project{workItem(workItemName)} to WorkItem{project}
+}
+
+relationship OneToMany {
+	WorkItem{employee} to Employee
+}
+
+//Use Data Transfer Objects (DTO)
+dto * with mapstruct
