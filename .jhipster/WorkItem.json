@@ -1,0 +1,35 @@
+{
+  "annotations": {
+    "changelogDate": "20260813193957"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "fields": [
+    {
+      "fieldName": "workItemName",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "workHour",
+      "fieldType": "Integer"
+    }
+  ],
+  "name": "WorkItem",
+  "relationships": [
+    {
+      "otherEntityName": "employee",
+      "relationshipName": "employee",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    },
+    {
+      "otherEntityName": "project",
+      "otherEntityRelationshipName": "workItem",
+      "relationshipName": "project",
+      "relationshipSide": "right",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

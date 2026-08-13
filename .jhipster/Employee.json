@@ -1,0 +1,55 @@
+{
+  "annotations": {
+    "changelogDate": "20260813193955"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "fields": [
+    {
+      "fieldName": "firstName",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "lastName",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "email",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "phoneNumber",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "hireDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "salary",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "active",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "workHours",
+      "fieldType": "Integer"
+    },
+    {
+      "fieldName": "techSkillSet",
+      "fieldType": "TechnicalSkill",
+      "fieldValues": "ENGINE_COMPONENT_REPAIRER,AUXILIARY_EQUIPMENT_REPAIRER,INTERIM"
+    },
+    {
+      "fieldName": "authSkillSet",
+      "fieldType": "InspectorSkill",
+      "fieldValues": "PROCESS_AUTHORIZER,TERMINATION_AUTHORIZER"
+    }
+  ],
+  "name": "Employee",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}
