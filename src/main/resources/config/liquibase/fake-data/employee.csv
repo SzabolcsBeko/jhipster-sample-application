@@ -1,0 +1,11 @@
+id;first_name;last_name;email;phone_number;hire_date;salary;active;work_hours;tech_skill_set;auth_skill_set
+1;Sandra;Koss;Ellis_McKenzie25@gmail.com;irritably;2026-08-13T07:15:29;5902;true;5461;ENGINE_COMPONENT_REPAIRER;PROCESS_AUTHORIZER
+2;Victoria;Ebert;Lorraine_Stehr66@gmail.com;wholly;2026-08-12T23:17:28;23715;true;2923;INTERIM;TERMINATION_AUTHORIZER
+3;Valerie;Bruen;Emerson20@hotmail.com;yum randomize;2026-08-13T03:54:20;13534;false;10119;ENGINE_COMPONENT_REPAIRER;TERMINATION_AUTHORIZER
+4;Amelia;Ondricka;Wallace49@hotmail.com;softly boo;2026-08-13T02:15:00;5775;false;32319;ENGINE_COMPONENT_REPAIRER;PROCESS_AUTHORIZER
+5;Queenie;Schulist;Aurelia.Schneider@yahoo.com;whose;2026-08-13T10:58:49;21211;true;12759;ENGINE_COMPONENT_REPAIRER;TERMINATION_AUTHORIZER
+6;Jose;Tremblay;Hugh15@yahoo.com;reasoning;2026-08-13T11:53:31;1816;true;16108;INTERIM;PROCESS_AUTHORIZER
+7;June;Bergnaum;Paulette77@gmail.com;dusk;2026-08-13T03:44:00;16840;false;30053;ENGINE_COMPONENT_REPAIRER;TERMINATION_AUTHORIZER
+8;Josh;Kub;Edna.Anderson@hotmail.com;attest anenst roundabout;2026-08-12T23:25:21;23828;true;27564;INTERIM;TERMINATION_AUTHORIZER
+9;Kitty;Hagenes;Thelma69@yahoo.com;waver;2026-08-13T10:52:41;3234;false;7052;INTERIM;TERMINATION_AUTHORIZER
+10;Brittany;Turner;Marc.Brekke0@hotmail.com;brr oof far;2026-08-13T08:35:49;7724;false;18373;INTERIM;TERMINATION_AUTHORIZER
