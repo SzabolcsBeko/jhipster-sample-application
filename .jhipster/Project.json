@@ -1,0 +1,40 @@
+{
+  "annotations": {
+    "changelogDate": "20260813192643"
+  },
+  "applications": ["*"],
+  "fields": [
+    {
+      "fieldName": "projectName",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "projectStatus",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "startDate",
+      "fieldType": "LocalDate"
+    },
+    {
+      "fieldName": "dueDate",
+      "fieldType": "LocalDate"
+    },
+    {
+      "fieldName": "totalWorkHours",
+      "fieldType": "Integer"
+    }
+  ],
+  "name": "Project",
+  "relationships": [
+    {
+      "otherEntityField": "workitemname",
+      "otherEntityName": "workItem",
+      "otherEntityRelationshipName": "project",
+      "relationshipName": "workItem",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "searchEngine": "no"
+}
