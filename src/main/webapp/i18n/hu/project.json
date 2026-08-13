@@ -1,0 +1,29 @@
+{
+  "projectWorkItemEmployeeApp": {
+    "project": {
+      "home": {
+        "title": "Projects",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Egy új Project létrehozása",
+        "createOrEditLabel": "Hozzon létre, vagy módosítson Projectt",
+        "notFound": "No Projects found"
+      },
+      "created": "Egy új Project lett létrehozva {{ param }} azonosítóval",
+      "updated": "A Project módosítva lett {{ param }} azonosítóval",
+      "deleted": "A Project törölve lett {{ param }} azonosítóval",
+      "delete": {
+        "question": "Biztos benne, hogy törölni szeretné az Projectt {{ id }} azonosítóval?"
+      },
+      "detail": {
+        "title": "Project"
+      },
+      "id": "ID",
+      "projectName": "Project Name",
+      "projectStatus": "Project Status",
+      "startDate": "Start Date",
+      "dueDate": "Due Date",
+      "totalWorkHours": "Total Work Hours",
+      "workitem": "Workitem"
+    }
+  }
+}
