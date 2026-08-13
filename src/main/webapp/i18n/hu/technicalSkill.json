@@ -1,0 +1,10 @@
+{
+  "projectWorkItemEmployeeApp": {
+    "TechnicalSkill": {
+      "null": "",
+      "ENGINE_COMPONENT_REPAIRER": "ENGINE_COMPONENT_REPAIRER",
+      "AUXILIARY_EQUIPMENT_REPAIRER": "AUXILIARY_EQUIPMENT_REPAIRER",
+      "INTERIM": "INTERIM"
+    }
+  }
+}
